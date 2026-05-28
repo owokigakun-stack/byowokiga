@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>bychudy clone</title>
+  <meta name="description" content="" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- Wallpaper layer (background image set from CMS settings) -->
+  <div id="wallpaper" class="wallpaper"></div>
+
+  <!-- Header / site title -->
+  <header class="site-header">
+    <h1 id="site-title" class="site-title">bychudy</h1>
+    <p id="site-tagline" class="site-tagline"></p>
+  </header>
+
+  <!-- Project grid -->
+  <main>
+    <section id="projects" class="grid" aria-label="Projects"></section>
+  </main>
+
+  <!-- Footer (Instagram + email) -->
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <!-- iOS-style floating dock -->
+  <nav id="dock" class="dock" aria-label="Quick links"></nav>
+
+  <!-- Lightweight markdown / front-matter parser is unnecessary because we
+       load a generated index.json. The CMS writes the markdown files AND
+       a Netlify build step regenerates index.json. See SETUP.md. -->
+  <script src="/script.js"></script>
+
+  <!-- Netlify Identity widget: required so login redirects from /admin work. -->
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => { document.location.href = "/admin/"; });
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "site_title": "bychudy",
+  "site_tagline": "",
+  "wallpaper": "https://framerusercontent.com/images/9CGS5vDnNEb9gNflSwYWSyamhQU.png",
+  "background_color": "#f4f1ec",
+  "text_color": "#111111",
+  "favicon": "/assets/favicon.png",
+  "footer": {
+    "instagram": "https://www.instagram.com/yourhandle/",
+    "email": "you@example.com",
+    "note": ""
+  },
+  "dock": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/yourhandle/",
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/240px-Instagram_icon.png"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:you@example.com",
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Mail_%28iOS%29.svg/240px-Mail_%28iOS%29.svg.png"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[build]
+  # Regenerate /content/projects.json from the markdown files in /content/projects
+  # every time the CMS commits a change.
+  command  = "node scripts/build-index.js"
+  publish  = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

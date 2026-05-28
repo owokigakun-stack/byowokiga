@@ -1,0 +1,9 @@
+{
+  "name": "bychudy-clone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-index.js",
+    "serve": "npx --yes http-server . -p 8080 -c-1"
+  }
+}

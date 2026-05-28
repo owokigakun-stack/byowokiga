@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "001-newonce",
+    "title": "Newonce",
+    "date": "2024-09-01",
+    "order": 1,
+    "image": "https://framerusercontent.com/images/ilvoXTDcnDsImvphfVtUJPTKOp8.jpg?scale-down-to=2048",
+    "link": "",
+    "body": "Sample project entry. Edit or delete from /admin."
+  },
+  {
+    "slug": "002-hotel-mafija",
+    "title": "Hotel Mafija Vinyl",
+    "date": "2024-08-01",
+    "order": 2,
+    "image": "https://framerusercontent.com/images/vs3eHHOnNIgYRpCxqrlx6kGu7ZE.png?scale-down-to=2048",
+    "link": "",
+    "body": ""
+  },
+  {
+    "slug": "003-stage-visuals",
+    "title": "Stage Visuals",
+    "date": "2024-07-01",
+    "order": 3,
+    "image": "https://framerusercontent.com/images/XiO6GJp2jWnohMsvZvpVErzzfPA.png",
+    "link": "",
+    "body": ""
+  },
+  {
+    "slug": "004-merch",
+    "title": "Merch",
+    "date": "2024-06-01",
+    "order": 4,
+    "image": "https://framerusercontent.com/images/NV75KWEj48oSYT4ASPNnYB91J8.jpg",
+    "link": "",
+    "body": ""
+  },
+  {
+    "slug": "005-kacperczyk",
+    "title": "Kacperczyk 2024",
+    "date": "2024-05-01",
+    "order": 5,
+    "image": "https://framerusercontent.com/images/KEAILhibiu6MJtAQoH4jN1iiJo.jpg?scale-down-to=2048",
+    "link": "",
+    "body": ""
+  },
+  {
+    "slug": "006-ryk",
+    "title": "Ryk",
+    "date": "2024-04-01",
+    "order": 6,
+    "image": "https://framerusercontent.com/images/jWCd6yieKKyRymQkEZLe6vjBEI.jpg?scale-down-to=2048",
+    "link": "",
+    "body": ""
+  }
+]
