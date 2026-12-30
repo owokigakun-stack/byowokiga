@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script defer src="speed.js?release=18"></script><script>
+const coverSource={'#vertica':'v/camera.webp','#project-66':'play/folio/facade.webp','#project-68':'play/folio/ugohero.webp','#zelen':'play/zelen0.webp','#asterisk':'04_asterisk_poster_v01.webp'}
+const firstCover=document.createElement('link')
+firstCover.rel='preload';firstCover.as='image';firstCover.fetchPriority='high';firstCover.href=coverSource[location.hash]||'eye.svg'
+document.head.append(firstCover)
+</script><title>Amiran — Playground</title><link rel="stylesheet" href="fonts.css?release=18"><link rel="stylesheet" href="play/style.css?release=18"><link rel="icon" href="eye.svg"></head>
+<body>
+<main id="field" aria-label="Draggable portfolio"><div id="world"></div></main>
+<header><button id="home" aria-label="Reset layout">a<span>.</span></button><div class="metal">
+<button id="about"><b>Amiran</b><small>Creative Director</small></button>
+<button id="index"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Index<sup>46</sup></button>
+<button id="shuffle" title="Shuffle" aria-label="Shuffle"><svg viewBox="0 0 24 24"><path d="M3 6h2c6 0 8 12 13 12h3m-3-3 3 3-3 3M3 18h2q3 0 5-4m4-5q2-3 4-3h3m-3-3 3 3-3 3"/></svg></button></div></header>
+<aside><i></i> Tashkent <time></time></aside>
+<footer><a href="keychain.html#home">Keychain ↗</a><div class="arrows metal"><button id="west" aria-label="Pan left">←</button><button id="east" aria-label="Pan right">→</button></div><div class="tools metal">
+<button id="minus" aria-label="Zoom out">−</button><button id="reset" title="Recenter and reset zoom">100%</button><button id="plus" aria-label="Zoom in">+</button><button id="mode" aria-label="Switch theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button></div></footer>
+<div id="mouse"></div>
+<dialog id="info"><nav><b></b><button>Close ×</button></nav><article></article></dialog>
+<dialog id="study"><nav><button id="exit">← Playground</button><b></b><button id="next">Next →</button></nav><iframe title="Project case study"></iframe></dialog>
+<script src="play/data.js?release=18"></script><script src="play/selection.js?release=18"></script><script src="play/desk.js?release=18"></script><script>
+function loadModel(){
+ if(!document.querySelector('.model canvas')||document.querySelector('dialog[open]'))return
+ import('./gpu/preview.js')
+}
+new MutationObserver(loadModel).observe(document.querySelector('#study'),{attributes:true,attributeFilter:['open']})
+addEventListener('load',()=>requestAnimationFrame(()=>requestAnimationFrame(loadModel)))
+</script></body></html>

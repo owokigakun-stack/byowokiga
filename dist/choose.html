@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><link rel="preload" as="image" fetchpriority="high" href="'+src+'"><script defer src="speed.js?v=17"></script><title>Amiran — Pick five</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="fonts.css?v=17">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141517;color:white;font:500 16px Inter,sans-serif;padding:0 5vw 6vw}
+header{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;background:#141517f5;padding:24px 0}
+h1{font-size:clamp(24px,4vw,72px);letter-spacing:-.07em;margin:0}main{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw}
+button{background:none;border:0;color:inherit;text-align:left;font:inherit;cursor:pointer;position:relative;padding:0}
+img{width:100%;aspect-ratio:1.8;object-fit:cover;display:block;margin-bottom:10px;opacity:.55;background:#303133;border-radius:7px}
+[aria-pressed=true] img,button:hover img{opacity:1}
+b{position:absolute;top:10px;right:10px;border-radius:50%;width:30px;line-height:30px;text-align:center;background:white;color:black}
+[aria-pressed=true] b,header button{background:#ff602c;color:#101010}header button{border-radius:32px;padding:14px 18px}button:disabled{opacity:.5;cursor:default}
+@media(max-width:720px){main{grid-template-columns:repeat(2,1fr);gap:20px 12px}body{font-size:13px}img{aspect-ratio:1.1}}
+</style></head><body><header><h1>Pick five</h1><button id="view"></button></header><main></main>
+<script src="play/data.js?v=17"></script><script src="play/selection.js?v=17"></script><script>
+const chosen=location.search?[...selection]:[],view=$('#view')
+function render(){
+ view.textContent=chosen.length===5?'Preview five ↗':chosen.length+' / 5 selected'
+ view.disabled=chosen.length!==5
+ document.querySelectorAll('main button').forEach((el,i)=>{
+ const pos=chosen.indexOf(ready[i])
+ el.setAttribute('aria-pressed',pos>=0)
+ el.querySelector('b').textContent=pos<0?'+':pos+1
+ el.disabled=pos<0&&chosen.length===5
+ })
+}
+ready.forEach(id=>{
+ const [name,,art]=projects.find(p=>p[4]===id),el=document.createElement('button')
+ const src=({'68':'play/folio/ugohero.webp','73':'v/duo.webp','66':'play/folio/u1.webp','59':'play/folio/s3.webp'})[id]||art
+ el.innerHTML='<img fetchpriority="high" alt="" src="'+src+'"><b></b>'+name
+ el.onclick=()=>{const idx=chosen.indexOf(id);if(idx>=0)chosen.splice(idx,1);else chosen.push(id);render()}
+ $('main').append(el)
+})
+view.onclick=()=>location.href='playground.html?five='+chosen.join(',')+'#home'
+render()
+</script></body></html>
